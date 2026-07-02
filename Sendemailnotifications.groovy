@@ -6,4 +6,4 @@ def call(String emailSbject,String emailBody,String recipients) {
         mimiType: 'text/html'
         )
         echo "email sent with subject: ${emailSbject} to recipients: ${recipients}"
-    }
+    }dir -Force
